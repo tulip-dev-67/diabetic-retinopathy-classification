@@ -21,9 +21,7 @@ This repo documents every step took, including the things that confused me, so o
 3. [Step 3: Exploring the data](#step-3-exploring-the-data)
 4. [Steps 4 + 5: Preprocessing and feature extraction](#steps-4--5-preprocessing-and-feature-extraction)
 5. [Step 6: Training and evaluating](#step-6-training-and-evaluating)
-6. [Step 7: Publishing on GitHub](#step-7-publishing-on-github)
-7. [Things that went wrong](#things-that-went-wrong-and-how-we-fixed-them)
-8. [Limitations and next steps](#limitations-and-next-steps)
+6. [Limitations and next steps](#limitations-and-next-steps)
 
 ---
 
@@ -110,7 +108,7 @@ python extract_features.py
 
    ![Model comparison](docs/images/step6-compare.png)
 
-3. **Final model** (`train.py`): Logistic Regression with balanced class weights. It gave up a little accuracy for much better recall on the rare, serious classes:
+3. **Final model** (`train.py`): Logistic Regression with balanced class weights and strong regularisation (C=0.001), chosen by macro F1. It gave up a little accuracy for much better recall on the rare, serious classes:
 
    | Class | Recall (SVM baseline) | Recall (final) |
    |---|---|---|
